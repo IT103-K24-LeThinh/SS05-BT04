@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title layout:title-pattern="$CONTENT_TITLE | $LAYOUT_TITLE">Restaurant</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Nhà Hàng Rikkei</h1>
+            <nav>
+                <a th:href="@{/dishes}">Danh sách món ăn</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div layout:fragment="content">
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Rikkei Restaurant. All rights reserved.</p>
+            <p>Hotline: 0123-456-789 | Email: info@rikkei.vn</p>
+            <p>Địa chỉ: 123 Đường Lê Lợi, Quận 1, TP.HCM</p>
+        </div>
+    </footer>
+</body>
+
+</html>

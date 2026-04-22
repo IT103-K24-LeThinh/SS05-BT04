@@ -1,4 +1,4 @@
-package com.restaurant.bai3.config;
+package com.restaurant.bai4.config;
 
 import nz.net.ultraq.thymeleaf.layoutdialect.LayoutDialect;
 import org.springframework.context.annotation.Bean;
@@ -12,7 +12,7 @@ import org.thymeleaf.spring6.view.ThymeleafViewResolver;
 
 @Configuration
 @EnableWebMvc
-@ComponentScan("com.restaurant.bai3")
+@ComponentScan("com.restaurant.bai4")
 public class AppConfig implements WebMvcConfigurer {
 //    @Bean
 //    public SpringResourceTemplateResolver templateResolver() {

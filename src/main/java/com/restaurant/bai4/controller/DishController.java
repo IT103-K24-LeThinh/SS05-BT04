@@ -1,6 +1,6 @@
-package com.restaurant.bai3.controller;
+package com.restaurant.bai4.controller;
 
-import com.restaurant.bai3.model.Dish;
+import com.restaurant.bai4.model.Dish;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;
